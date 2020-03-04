@@ -8,13 +8,13 @@
 * Tehnik - 21 Loodus- ja tehnikateaduste tippspetsialistid
 * Maaler - 71 Ehitustöölised, v.a elektrikud
 * Nõustaja - 26 Õigus-, sotsiaal- ja kultuurivaldkonna tippspetsialistid
-* Arst
+* Arst - 32 Tervishoiu keskastme spetsialistid
 * Ehitaja - 71 Ehitustöölised, v.a elektrikud
-* Ettelugeja
+* Ettelugeja - 51 Isikuteenindajad
 * Õmbleja - 75 Toiduainete ja puidutöötlejad, rõivatööstuse ja muude käsitööalade töötajad
-* Raamatupidaja
-* Juuksur
+* Raamatupidaja - 33 Äri- ja haldusalal töötavad keskastme spetsialistid
+* Juuksur - 51 Isikuteenindajad
 * Psühholoog - 26 Õigus-, sotsiaal- ja kultuurivaldkonna tippspetsialistid
-* Aednik
-* Logistik
+* Aednik - 92 Lihttöölised põllumajanduses, metsanduses ja kalanduses
+* Logistik - 
 * Torumees
