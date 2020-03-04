@@ -16,5 +16,5 @@
 * Juuksur - 51 Isikuteenindajad
 * Psühholoog - 26 Õigus-, sotsiaal- ja kultuurivaldkonna tippspetsialistid
 * Aednik - 92 Lihttöölised põllumajanduses, metsanduses ja kalanduses
-* Logistik - 
-* Torumees
+* Logistik - 42 Klienditeenindajad
+* Torumees - 96 Prügivedajad jms lihttöölised
